@@ -47,6 +47,6 @@ Cuando el dominio esté confirmado:
 ## Pendientes
 
 - [ ] Confirmar el dominio definitivo y agregar `CNAME`.
-- [ ] Confirmar el correo de soporte (hoy el sitio usa `soporte@findants.cl`).
+- [ ] Confirmar el correo de soporte (hoy el sitio usa `isaac.rojas.it@gmail.com`).
 - [ ] Reemplazar el dominio de ejemplo en `canonical` y etiquetas Open Graph.
 - [ ] Agregar capturas de la app cuando existan.
