@@ -459,6 +459,14 @@ section {
   color: var(--pine-900);
 }
 
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.88em;
+  background: var(--mint-100);
+  border-radius: 5px;
+  padding: 1px 5px;
+}
+
 .prose .callout {
   border: 1px solid var(--line);
   background: var(--white);
